@@ -1,1 +1,1 @@
-# Tech-Academy-Project
+# Tech-Academy-Projects
